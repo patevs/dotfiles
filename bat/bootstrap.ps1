@@ -22,7 +22,13 @@
 # Configuration directory location
 $destinationDir = "$ENV:APPDATA\bat"
 
+# Get path to bat configuration file:
+# bat --config-file
+
 # --------------------------------- [Execution] --------------------------------- #
+
+# Generate default bat configuration file:
+# bat --generate-config-file
 
 # Create destination directory
 New-Item $destinationDir -ItemType Directory -Force -ErrorAction SilentlyContinue # 2>&1 | Out-Null
